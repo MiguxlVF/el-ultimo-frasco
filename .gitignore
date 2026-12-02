@@ -1,0 +1,10 @@
+# Godot cache
+.godot/
+
+# Bundled Godot, JDK and Android SDK (hundreds of MB), and exported builds
+tools/
+build/
+
+# Working notes and tool state
+odd/
+.claude/
